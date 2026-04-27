@@ -1,4 +1,4 @@
-module github.com/kisielk/errcheck
+module github.com/michaeldimchuk/errcheck
 
 go 1.25.0
 

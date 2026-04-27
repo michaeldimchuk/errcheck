@@ -10,7 +10,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/kisielk/errcheck/errcheck"
+	"github.com/michaeldimchuk/errcheck/errcheck"
 	"golang.org/x/tools/go/packages"
 )
 
